@@ -1,0 +1,8 @@
+{
+  "name": "Monogram Greeting Card Maker",
+  "description": "Customize initials, recipient names, occasions, fold & themes",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
