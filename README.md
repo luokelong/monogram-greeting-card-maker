@@ -1,5 +1,8 @@
 # Monogram Greeting Card Maker
 
+> This project is a branch tool of **[Print-Ready Tools: Turn Any Idea Into a Form-based Vector PDF Generator](https://printreadytool.com/)**. Visit [https://printreadytool.com/](https://printreadytool.com/) to explore more Form-based and Vector-based PDF Generators.
+
+
 > Customize initials, recipient names, occasions, fold & themes
 
 Create boutique-quality personalized initial greeting cards right from your browser—no design software required. **Monogram Greeting Card Maker** pairs a bold focal initial letter with handcrafted vector illustrations, a satin ribbon bow and optional hanging year tag, switchable square or half-fold formats, an optional double-sided inside message page, and curated Free and Pro print themes exported as crisp 100% vector PDFs.
